@@ -1,0 +1,1 @@
+Travic CI will be used for Unit testing of implemented Code on Django.
