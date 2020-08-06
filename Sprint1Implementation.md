@@ -1,0 +1,1 @@
+Django Framework for Web Application  development will be used to implement the code.
