@@ -1,0 +1,1 @@
+This is where you get to when you login directly to the website![Home Page](https://github.com/SDP2020/TheWebsite/blob/master/Screenshot%20from%202020-08-11%2009-19-56.png)
