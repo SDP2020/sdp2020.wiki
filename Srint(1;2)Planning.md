@@ -9,7 +9,9 @@ Discussions are in the Teams/Discussions folder.
 
 The meeting minutes are: 
 Database ssh to lamp server.
-User must not see yhe About page when not logged in.
+
+User must not see the About page when not logged in.
+
 Make diagrams for the Scenorio, Logical, Physical, Process, Deployment and Development views.
 
 Add the Kudu Bucks balance check, Moodle and SAKAI Web Scrapping User stories on Taiga.
