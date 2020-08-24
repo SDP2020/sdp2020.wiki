@@ -1,7 +1,7 @@
 ## The Functional requirements of the User (Student) are:
 
 - To have their details validated once input into the Web Browser
-- To have their Courses listed 
+- To have their Courses listed if Login is valid
 - To have a Wits Library link that redirects them to the library
 - To have a SAKAI and Moodle Web Scrapping
 
