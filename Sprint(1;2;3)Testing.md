@@ -10,4 +10,7 @@ The kudu bucks functionality must shows the Student the balance.
 
 Web Scapping of Moodle and SAKAI must allow student to access their Course from Moodle or SAKAI.
 
+# Sprint 3
+Textbook purchase functionality 
 
+Web Scrapping functionality 
