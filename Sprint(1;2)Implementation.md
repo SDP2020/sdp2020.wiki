@@ -10,3 +10,7 @@ Database server access.
 Kudu Bucks balance checking.
 
 Links that redirect to Wits Library, Moodle and SAKAI WebScrapping.
+
+# Sprint 3
+
+Textbook purchase functionality implemented using Django 
