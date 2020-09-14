@@ -17,3 +17,10 @@ Make diagrams for the Scenorio, Logical, Physical, Process, Deployment and Devel
 Add the Kudu Bucks balance check, Moodle and SAKAI Web Scrapping User stories on Taiga.
 
 Update the Testing, Coverage testing and Unit Testing.
+
+## Sprint 3
+Add Textbook market place functionality for purchase using Kudu bucks.
+
+Add web scrapping for Moodle, SAKAI and Library.
+
+Consult about Time managing Functionality. 
