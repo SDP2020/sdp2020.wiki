@@ -1,4 +1,19 @@
+## Sprint 4 meeting minutes
+Append year to the search Web scrapping criteria to get course accuracy 
+
+Pull data from Moodle and SAKAI simultaneously 
+
+Use Google Scholar for Library access Web Scrapping 
+
+Use Tree structure for Moodle and SAKAI courses access
+
+Allow login into both Moodle and SAKAI
+
+Set the Sprint Review for Sprint 4 then discuss the Time management functionality. 
+
 ## Meeting Sprint 1
+
+
 Tasks for Analysing, Designing, Testing and Implementing the Validate Student and List Courses Use Case were delegated among members. 
 
 The agenda for the next meeting was set for Sprint 1 retrospective preparation. 
@@ -24,3 +39,4 @@ Add Textbook market place functionality for purchase using Kudu bucks.
 Add web scrapping for Moodle, SAKAI and Library.
 
 Consult about Time managing Functionality. 
+
