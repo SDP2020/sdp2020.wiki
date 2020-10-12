@@ -14,3 +14,6 @@ Links that redirect to Wits Library, Moodle and SAKAI WebScrapping.
 # Sprint 3
 
 Textbook purchase functionality implemented using Django 
+
+ # Sprint 4
+Web Scrap and Google Scholar functionality. 
