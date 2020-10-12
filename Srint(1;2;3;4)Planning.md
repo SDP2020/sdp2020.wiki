@@ -1,5 +1,11 @@
+## Final Retrospective 
+Make Use case Diagram traceable along with Class Diagram to Functionality
+Improve testing. 
+
 ## Sprint 4 meeting minutes
 Append year to the search Web scrapping criteria to get course accuracy 
+
+
 
 Pull data from Moodle and SAKAI simultaneously 
 
